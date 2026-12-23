@@ -5,7 +5,7 @@
 # and 90% branches over every file in app/ and lib/) and exits non-zero if any
 # example fails or coverage is below the gate.
 #
-# OwnStack runs this before every eventreg deploy: the app's testing config is
+# Ownstack runs this before every eventreg deploy: the app's testing config is
 # test_command=bin/ci-test, test_runner=stack, test_image=ruby:3.4.7,
 # tests_block_deploy=true. It then runs in a throwaway container on the deploy
 # stack with the checkout at /app and a cache volume at /cache. Run it locally

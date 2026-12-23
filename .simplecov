@@ -3,7 +3,7 @@
 # Coverage gate for eventreg (2026-11-06).
 #
 # spec/spec_helper.rb starts it when COVERAGE is set; bin/ci-test sets it, and
-# OwnStack's pre-deploy test gate runs bin/ci-test, so a build that drops below
+# Ownstack's pre-deploy test gate runs bin/ci-test, so a build that drops below
 # these numbers does not deploy.
 #
 # Every file under app/ and lib/ counts, loaded or not (the rails profile
